@@ -48,9 +48,9 @@ Evaluate model accuracy, plot loss curves, and visualize predictions on a sample
 
 ## PROGRAM
 
-### Name: Ragul.K
+### Name: SANJAYKUMAR B
 
-### Register Number: 212224040258
+### Register Number: 212224230242
 
 ```python
 import pandas as pd
@@ -212,8 +212,8 @@ train_losses, val_losses = train_model(model, train_loader, test_loader, loss_fn
 evaluate_model(model, test_loader, X_test, y_test)
 
 # Plot loss
-print('Name:Ragul.K')
-print('Register Number:212224040258')
+print('Name:SANJAYKUMAR B')
+print('Register Number:212224230242')
 history_df = pd.DataFrame({"loss": train_losses, "val_loss": val_losses})
 history_df.plot(title="Loss Over Epochs")
 plt.xlabel("Epoch")
@@ -229,8 +229,8 @@ output = model(sample)
 preds = torch.argmax(output, dim=-1).squeeze().cpu().numpy()
 true = y_test[i].numpy()
 
-print('Name:Ragul.K')
-print('Register Number:212224040258')
+print('Name:SANJAYKUMAR B')
+print('Register Number:212224230242')
 print("{:<15} {:<10} {}\n{}".format("Word", "True", "Pred", "-" * 40))
 for w_id, true_tag, pred_tag in zip(X_test[i], y_test[i], preds):
     if w_id.item() != word2idx["ENDPAD"]:
@@ -244,11 +244,13 @@ for w_id, true_tag, pred_tag in zip(X_test[i], y_test[i], preds):
 ### OUTPUT
 
 ## Loss Vs Epoch Plot
-<img width="804" height="640" alt="image" src="https://github.com/user-attachments/assets/b4f07d64-0e23-4999-9bc1-75377815b661" />
+
+<img width="727" height="493" alt="image" src="https://github.com/user-attachments/assets/6ad07ef8-0e7b-415f-bdad-7a3225efc61f" />
 
 
 ### Sample Text Prediction
-<img width="489" height="568" alt="image" src="https://github.com/user-attachments/assets/ed1fa599-3204-4404-a754-f41a6ba3b677" />
+
+<img width="608" height="435" alt="image" src="https://github.com/user-attachments/assets/296356e0-08ec-49e3-9b3f-0d6b6a6ce00b" />
 
 
 ## RESULT
